@@ -1,4 +1,4 @@
-# FloodSentinel 🌊
+# FloodSentinel
 
 **IoT-Based Drainage Water Level Monitoring and Early Warning System**
 
